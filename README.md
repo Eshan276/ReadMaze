@@ -1,11 +1,11 @@
 # Maze Game  
 Welcome to the interactive maze game! Many people play at once, Only the latest move is applied.
 
-**Player position:** (4, 7)  
-![Maze](https://github-maze-game.vercel.app/images/pos_4_7.png?t=1797619371751)
+**Player position:** (5, 5)  
+![Maze](https://github-maze-game.vercel.app/images/pos_5_5.png?t=1797619382248)
 
 Use these to move:  
-[⬆️ Move up](https://github-maze-game.vercel.app/move/4_7_w)  
-[⬇️ Move down](https://github-maze-game.vercel.app/move/4_7_s)  
-[⬅️ Move left](https://github-maze-game.vercel.app/move/4_7_a)  
-[➡️ Move right](https://github-maze-game.vercel.app/move/4_7_d)
+[⬆️ Move up](https://github-maze-game.vercel.app/move/5_5_w)  
+[⬇️ Move down](https://github-maze-game.vercel.app/move/5_5_s)  
+[⬅️ Move left](https://github-maze-game.vercel.app/move/5_5_a)  
+[➡️ Move right](https://github-maze-game.vercel.app/move/5_5_d)
