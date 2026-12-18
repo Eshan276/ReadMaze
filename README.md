@@ -2,7 +2,7 @@
 Welcome to the interactive maze game! Many people play at once, Only the latest move is applied.
 
 **Player position:** (2, 0)  
-![Maze](https://github-maze-game.vercel.app/images/pos_2_0.png?t=1797626341071)
+![Maze](https://github-maze-game.vercel.app/images/pos_2_0.png?t=1797626353508)
 
 Use these to move:  
 [⬆️ Move up](https://github-maze-game.vercel.app/move/2_0_w)  
